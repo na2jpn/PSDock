@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+*.egg-info/
+
+# Local settings and station data
+/config/
+/log/
+/logbook/
+/logdata/
+/var/
+/output/
+/bak/
+*.log
+.env
+.env.*
+
+# Windows builds and packages
+/build/
+/build-updater/
+/build-hamlib/
+/dist/
+/release/
+*.spec
+Thumbs.db
+Desktop.ini
+.DS_Store
