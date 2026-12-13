@@ -1,0 +1,763 @@
+{
+  "product": "PSDock",
+  "version": "0.38",
+  "revision": "FIX1-review",
+  "files": [
+    {
+      "path": "PATCH_0.35.md",
+      "sha256": "ed3c44d66f5245173535e84e6049d9d5b07ad0dd96d14070564561cf05a6bbb2"
+    },
+    {
+      "path": "PATCH_0.35_FIX1.md",
+      "sha256": "2f4e691dba2649fef73ed1df38463653a7f4ed813af01b09cee108156355ab9a"
+    },
+    {
+      "path": "PATCH_0.35_FIX2.md",
+      "sha256": "3c62302705e2f7ebe24b7093981055732650a8e9812dd51e41d91ac79b5a9ad9"
+    },
+    {
+      "path": "PATCH_0.35_FIX3.md",
+      "sha256": "299d101f4a6ae9bb70382776a82f609f71ec136fc7037161e221727b13c17b16"
+    },
+    {
+      "path": "PATCH_0.36.md",
+      "sha256": "72ae1acd420563d1b4d184285b127d2a6796c471c459f4fb5a69d1342da33b20"
+    },
+    {
+      "path": "PATCH_0.37.md",
+      "sha256": "98c0cf594987839139b97ceaecb03fa27406bfb7cda39f3c7630a21fe414c3a8"
+    },
+    {
+      "path": "PATCH_0.38.md",
+      "sha256": "d24c327dc42813d9f1d2804ff9d908aff6b888efe3fba1a7057d570341ee243b"
+    },
+    {
+      "path": "PATCH_0.38_FIX1_REVIEW.md",
+      "sha256": "4de5982cbcfcc63a3e8bad3787b60deff98d5e100095e73ee3b11562da9b801f"
+    },
+    {
+      "path": "START_HERE.md",
+      "sha256": "64a733295b347ba87f2cd472c621d343e6c0f9e58ba3e5bc2c1e3023cde207e9"
+    },
+    {
+      "path": "assets/fonts/NOTICE.txt",
+      "sha256": "d821a5285417eaae9cda5f4bf788af459aafee371cb9540ac4bdbf4cb7ecdf85"
+    },
+    {
+      "path": "assets/fonts/NotoSansJP-Bold.otf",
+      "sha256": "1b0edfb500b73a4fa8a4fcaae1bbbd403994e08e73e3e0da37e70d3853f42c5f"
+    },
+    {
+      "path": "assets/fonts/NotoSansJP-Regular.otf",
+      "sha256": "dff723ba59d57d136764a04b9b2d03205544f7cd785a711442d6d2d085ac5073"
+    },
+    {
+      "path": "assets/fonts/OFL.txt",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+    },
+    {
+      "path": "assets/fonts/manifest.json",
+      "sha256": "4562e97ed6a4eea7d3e9f481e787d2eb73e21b7f622b87e5ee9dd46de312b2ec"
+    },
+    {
+      "path": "assets/psdock.ico",
+      "sha256": "5c09e9aab308df908fe4e6d8c679ea88c23b30d7d0ccc05bf31a4883b7b31a70"
+    },
+    {
+      "path": "assets/psdock.png",
+      "sha256": "0ddca8b25be87a525f3bab2bef9cc68a54d861d77c89d133ee5a4b52738d3af8"
+    },
+    {
+      "path": "build-windows.ps1",
+      "sha256": "1f5aaa8fca034e28cf6e32d56dcc978077230ab7a154648a5865240c4216f62b"
+    },
+    {
+      "path": "docs/0.32.md",
+      "sha256": "472ce9b55b9b8c8ff8c111bfc106a6b82b9c670cd52a39526d05ba0ea80891f0"
+    },
+    {
+      "path": "docs/0.33.md",
+      "sha256": "2e413aabd60fd14943093d396bc3f1e467178e8090e1d91c83fd4a3a8962c046"
+    },
+    {
+      "path": "docs/0.34.md",
+      "sha256": "3668822be483c7494d5130b8fb97d0d6a2f40668ad5366db74322a66ac5e8df3"
+    },
+    {
+      "path": "docs/0.35.md",
+      "sha256": "1a1340d9fa4fdc262c8a79849fb15a78318f47155556ace508b624f2654f0c58"
+    },
+    {
+      "path": "docs/0.36.md",
+      "sha256": "68a049de188490d43511146f4086e29823828d789093b87c73fda5e8f0af2260"
+    },
+    {
+      "path": "docs/0.37.md",
+      "sha256": "a4dbb1f01c66878e65342398284d21b4da42ddfbd744797fd2f894cd63eeb5e9"
+    },
+    {
+      "path": "docs/0.38.md",
+      "sha256": "272f55e76f1a9b67817c9c49fc3cb00970965074a524a5d19ed05dbf19d7c123"
+    },
+    {
+      "path": "docs/DISTRIBUTION_TERMS.txt",
+      "sha256": "401774fcb76b240068b83151fd5c28c4d1fbdb02af57298abe020d87bdae35f1"
+    },
+    {
+      "path": "docs/DSTAR_REFERENCES.md",
+      "sha256": "f6eeb4a3edfbf69cf4dddbfb7ab541c46974c925c424d7657170b0645ac7e759"
+    },
+    {
+      "path": "docs/FIX1.md",
+      "sha256": "4e1d84dac65d66a5bc981c6dc170365530084927e7b871f9e1fe14527af8e832"
+    },
+    {
+      "path": "docs/FIX2.md",
+      "sha256": "4462f753d9c53708d42e9dc4f12bba081f542cededebfdd06ab62700566a6ba6"
+    },
+    {
+      "path": "docs/HAMLIB.md",
+      "sha256": "c273b1daecbcae71351614dcec5a06318af0e223daa3ff7220ab6fa2b08b4fbf"
+    },
+    {
+      "path": "docs/IC7300_CONTROL_AUDIT.md",
+      "sha256": "3f3dccf538d645fe4b4f160232d50e69359af2750add825617ed025f00490785"
+    },
+    {
+      "path": "docs/SCOPE_PROTOCOLS.md",
+      "sha256": "f99b76d80b5a5903249b336673d4a48971e96ef0c2fe599d6eea460234234103"
+    },
+    {
+      "path": "docs/SPECIFICATION.md",
+      "sha256": "c35245a00878a960da330ade9522ff027a1e855075b3183d5702a109bef5ef8f"
+    },
+    {
+      "path": "docs/THIRD_PARTY.md",
+      "sha256": "78f08e887bace5ebf2d163caf0f04154316c5d952ffc875ae77d95cb1dd59b66"
+    },
+    {
+      "path": "docs/UNIMPLEMENTED.md",
+      "sha256": "fb16b28775b1c52fdea443dcafafaa55b117febb6ee5cd05ca81d7c99b545b3a"
+    },
+    {
+      "path": "docs/UPDATE.md",
+      "sha256": "2ce26ece478d0f69d7df32a983721123646eb56a679be2bfe14fa2c8b37adfe3"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "sha256": "47c7a4b7701ac968d43d020050135025a95b27e23001a4bf9af18108f7fefa36"
+    },
+    {
+      "path": "docs/VALIDATION_031.md",
+      "sha256": "ac4ab76cb4b0cacb87740248ccd4eea66fdbaad1d7cfa7176a4f5715b6b373c9"
+    },
+    {
+      "path": "docs/VALIDATION_032.md",
+      "sha256": "89302aed3546fc32485b1b87778eb0beb9e047b778c6d0b726b9d1bf297d2ae4"
+    },
+    {
+      "path": "docs/VALIDATION_033.md",
+      "sha256": "541a7984c3383cadb290381d360468814c47faf0b1862a05ccbb949abc67acc2"
+    },
+    {
+      "path": "docs/VALIDATION_034.md",
+      "sha256": "d1b1df32501a7a63596c1023900eb62b621248e51204c8074d47356f0ffe4f57"
+    },
+    {
+      "path": "docs/VALIDATION_035.md",
+      "sha256": "393c92fb990e5b366728c90a94c50c9d530afa5a191901e76e8e7b940b97ea09"
+    },
+    {
+      "path": "docs/VALIDATION_036.md",
+      "sha256": "8a76775cfcfb776ef7a5d67e003956ba32d4c1726bb8fc86abf58355e828f00e"
+    },
+    {
+      "path": "docs/VALIDATION_037.md",
+      "sha256": "d138705647aa9b5d9f873a642980d25488ad13f57ac2ab72152c44be09775f05"
+    },
+    {
+      "path": "docs/VALIDATION_FIX1_REVIEW.md",
+      "sha256": "e93d30308aa45628f2b6cfb2207de69125bf36444671c8af2cdda631f96a834a"
+    },
+    {
+      "path": "docs/guides/capabilities_en.html",
+      "sha256": "64a1f0dd56c912a9283e19033912b6513b9a2664b36f4900acb535785d898676"
+    },
+    {
+      "path": "docs/guides/capabilities_ja.html",
+      "sha256": "ffd278a77853a9f5214d75dafd98b94f25eba59452b32ea1ecd8606e829fb3c1"
+    },
+    {
+      "path": "docs/guides/scope_en.html",
+      "sha256": "a60cb6cd8ae9c89bbd65d94d4b0d16703a7acc74ba18a384ccc81fd8dd316991"
+    },
+    {
+      "path": "docs/guides/scope_ja.html",
+      "sha256": "43812405edbb42e329ae5bcb049a63968a56cd7a1d87e25df10759a3294415ed"
+    },
+    {
+      "path": "docs/guides/setup_en.html",
+      "sha256": "7e1b46c9c0136af936a37128ce10164b64afed47d0e5127d39262c2a1554f99a"
+    },
+    {
+      "path": "docs/guides/setup_ja.html",
+      "sha256": "a68adea19fba12c97b292576c62a8ccaaca9150d5f156ba611f86782dd1711a0"
+    },
+    {
+      "path": "docs/guides/shortcuts_en.html",
+      "sha256": "65d6a20279a6929b7872b03ff8f3103a29c7e062b8c4efe8cbd3e849d6e1a136"
+    },
+    {
+      "path": "docs/guides/shortcuts_ja.html",
+      "sha256": "5610ea45c395c7af4e42f45027a73c3605b2611ebfda41297a2b54566c5de7a5"
+    },
+    {
+      "path": "docs/preview_032_settings_microphone.png",
+      "sha256": "b25dd4362366000b83af2d65f4d87f6d6ca055a7c9fedb79cd60ac4c4a997255"
+    },
+    {
+      "path": "docs/preview_032_settings_radio.png",
+      "sha256": "05bb9b77b010a31e1cd59096b427c733a2d4ccf6612ec4562ea515157edbe820"
+    },
+    {
+      "path": "docs/preview_032_settings_speaker.png",
+      "sha256": "69c8459a2f468a75f8c64697c3aa09ea1766419bb59241fe7479f904139a10e5"
+    },
+    {
+      "path": "docs/preview_033_update.png",
+      "sha256": "3493eb59ca7048ca6c6cde9f741d067e5f7b28c04a720ced5269d2ccef228a03"
+    },
+    {
+      "path": "docs/preview_034_blank.png",
+      "sha256": "80f102d9d6835031e47de21cc623db65b3004bafd15aaee581fdfbce3b3c1820"
+    },
+    {
+      "path": "docs/preview_034_dial.png",
+      "sha256": "4c96ae7781848cbcda8194533b30506b733d56437141bdefa050f711081d55d2"
+    },
+    {
+      "path": "docs/preview_034_frequency.png",
+      "sha256": "a528fb6f6ff106973e55c68d21de4a3b5963df3beb84472b31cc9444c1bd611e"
+    },
+    {
+      "path": "docs/preview_034_history.png",
+      "sha256": "271951682db288318648d44f3ed11beda2a3a728df937cde887af90f65ca7d29"
+    },
+    {
+      "path": "docs/preview_034_levels.png",
+      "sha256": "92b7b619021a90bfefbe8be83e3bf906dc1d63b514a878d406f08c193971701d"
+    },
+    {
+      "path": "docs/preview_034_meter.png",
+      "sha256": "b5b172bba3d60a2f4b9830525d44e6e4eed9a3e08796435089b148bc3ca8944f"
+    },
+    {
+      "path": "docs/preview_034_overview.png",
+      "sha256": "7627c49757ed0cb471a6f2290a87adc7f6c7ccaadcee23c1b7539d0b2aea80c6"
+    },
+    {
+      "path": "docs/preview_034_rx.png",
+      "sha256": "dd982ab9584e22070be81b5a7f0332875602b455c081c7eb7e915100c0d816fe"
+    },
+    {
+      "path": "docs/preview_034_scope.png",
+      "sha256": "a52a397aaa2045b1941f7842229f63d335cc5f1c4c1ebc5a60811b470bb7e744"
+    },
+    {
+      "path": "docs/preview_034_triple.png",
+      "sha256": "a41355e1ec3cb9014b74f35072472fa2f3f5bc71bfaaeb7bbd89276aab7ca43c"
+    },
+    {
+      "path": "docs/preview_035_single.png",
+      "sha256": "133ad9bf74053cc76f5727996bd6c72c88e61f4cba62f2d22801dd0ac49b80b2"
+    },
+    {
+      "path": "docs/preview_035_triple.png",
+      "sha256": "a2c01b32f5c94b8cab5ed937af936fa7fbba2c7690ea07125c4644cd05f57f91"
+    },
+    {
+      "path": "docs/preview_036_about.png",
+      "sha256": "6003be6c593124a662570211d6006d95cf0530ad756e1068e6cc4dfee1bc0928"
+    },
+    {
+      "path": "docs/preview_036_main.png",
+      "sha256": "bb293b24e937c95e15cadb6b3af1df98efc0197a063d83e02a9de3152076fd36"
+    },
+    {
+      "path": "docs/preview_037_single.png",
+      "sha256": "3a37f0385e3f9ad1524b696a8b7b61c13153c475932932fda9adc89787451239"
+    },
+    {
+      "path": "docs/preview_037_triple.png",
+      "sha256": "86917b668077b741436129c934f1fb62493d82897b92aed6141041bf01c6219c"
+    },
+    {
+      "path": "docs/preview_038_expanded.png",
+      "sha256": "cf81d7f12f37c5f79a4414d6a61d92ec2e87f941b33c4f7715b291d14c3d4c60"
+    },
+    {
+      "path": "docs/preview_038_hub.png",
+      "sha256": "ef9f2a95e456042b340b72260e134538c13efbc07c33ef5d43bd063bc392299d"
+    },
+    {
+      "path": "docs/preview_038_rx.png",
+      "sha256": "cd5ae3d414e8c4bf934a282a5c1374c86f3fe12f5e883277fe59a0913e75885c"
+    },
+    {
+      "path": "docs/preview_038_single.png",
+      "sha256": "17fed0374db9a032f59b3a9a4153e865f64bd6b7093286c23b94ea5d57f1676b"
+    },
+    {
+      "path": "docs/preview_038_triple.png",
+      "sha256": "e0f09b0b0c945664c565e185e9124fa02c374ecb27f9ea6cf9a2e274e9159063"
+    },
+    {
+      "path": "docs/preview_038_vfo.png",
+      "sha256": "829bfd4130556b9b70d4d38e2fb63b97d102b40133c074a1b7701fd597e88184"
+    },
+    {
+      "path": "docs/preview_single.png",
+      "sha256": "3145ed7d7883578dfc016fda7bb69f33952868263fef59aefdac324e8a515a14"
+    },
+    {
+      "path": "docs/preview_triple.png",
+      "sha256": "708b4ea8183e7bfa9dd175b65a1531b64e054548305cf92fc4aaae47720f159a"
+    },
+    {
+      "path": "lang/en.json",
+      "sha256": "f6ed1fc5a6c3bc235bf1f279f3f7939c66fc87cbc7cf9e4442f551e5a5cfc325"
+    },
+    {
+      "path": "lang/ja.json",
+      "sha256": "e6689d1f9bbc1b7b9f99d080e49494a6812ec3f9f3adc766aecd15e2b4adc070"
+    },
+    {
+      "path": "main.py",
+      "sha256": "c89d0ce696d6b084fed04735735ffc83b4341f15fab80e9c3bb6b254fdfe9f54"
+    },
+    {
+      "path": "meta/source.json",
+      "sha256": "ff6f44a6befe074563a21c4ce55cd6df19d17236d5247382fb1e2c202bf87a5a"
+    },
+    {
+      "path": "psdock/__init__.py",
+      "sha256": "ea6e6788fe5cca74e423ffaea3f145b9d1aedf9e482d90735bc83bb61da2625e"
+    },
+    {
+      "path": "psdock/app.py",
+      "sha256": "bbf8004d0f5b26f211bae1a5c4a811fe7df1d7e8af0d72319965a4dea2b96260"
+    },
+    {
+      "path": "psdock/audio.py",
+      "sha256": "521cd710f90d9f25a2719011c1220957ee45b2b142d0bf292a57acd8dce8ab93"
+    },
+    {
+      "path": "psdock/civ7300.py",
+      "sha256": "4b977d5b2585028e433a782e211a207fdd068e438f302afcddcdf378516630b7"
+    },
+    {
+      "path": "psdock/controls.py",
+      "sha256": "0b3afd2f0959354b7eaaab1d4d1e142ff79de0b9ba7e863a436d506d1b39f529"
+    },
+    {
+      "path": "psdock/core.py",
+      "sha256": "42095c012c7ac60da9efa4b7fbccebcbc5feccc76812d6925c053407d9a4ed76"
+    },
+    {
+      "path": "psdock/dialogs.py",
+      "sha256": "efaae238b6ec4139771e7943d061955f2443d7143f485b4d4439b85b6751be8f"
+    },
+    {
+      "path": "psdock/fonts.py",
+      "sha256": "6f65311d52c9ae5fda518bdbd60ca213be1a8e3f28374f373827a65df9630931"
+    },
+    {
+      "path": "psdock/ft710_scope.py",
+      "sha256": "68c179556c4ab98312e3d788cbe32bb455ce0c18652bac0ca74d9acd053e6c4a"
+    },
+    {
+      "path": "psdock/guides.py",
+      "sha256": "e98206f33648fc5fc9506177d60505b3c7d64a52cd8202e6ddfc0a1beb06bdaa"
+    },
+    {
+      "path": "psdock/hamlib.py",
+      "sha256": "5fd8279f59940ec4c1e87d64ae66be81fec89c6aaef8166ee888e27f53e58627"
+    },
+    {
+      "path": "psdock/hamlib_dll.py",
+      "sha256": "2f7ad3fa818d01010867c5c938aeaab5bceb8c46ddd690c14289107ba7c6b199"
+    },
+    {
+      "path": "psdock/hamlib_transport.py",
+      "sha256": "a94cf56e57e7bd6e27f6f56294701082148cefd2e326cbb45ed2d863f4d96ce0"
+    },
+    {
+      "path": "psdock/hamlib_worker.py",
+      "sha256": "7f822071582fb96b96ec4817c1f01773de3443729038579f77cd5a50c4802ceb"
+    },
+    {
+      "path": "psdock/media_ui.py",
+      "sha256": "b8a536624377386c0a10b6e5ffd922f07bfd6f249b1de00ba2ee786dc2eb841d"
+    },
+    {
+      "path": "psdock/meters.py",
+      "sha256": "28731310071fb52370655ecaddd76f5d227a1e62f3e03b565c4818bc9692f86f"
+    },
+    {
+      "path": "psdock/model_caps.py",
+      "sha256": "421303abfbc733b6ca36912186cdcc44cab8dc7644e4c2c84bfff1a08d44a264"
+    },
+    {
+      "path": "psdock/models.py",
+      "sha256": "8f52c74aa787ae2c95b0331975348395564556c10c8e4f2bc9e06429b3fcd679"
+    },
+    {
+      "path": "psdock/panel_controls.py",
+      "sha256": "bf4a96c9b994965f66635372d41d5923196d5a9292e3cf8f29fc3b47f6e56782"
+    },
+    {
+      "path": "psdock/panel_layout.py",
+      "sha256": "a9aa1ff6e6b8206fe4a33ce4539e90f865fabb56ffa76904fc22e20aa0ac53e8"
+    },
+    {
+      "path": "psdock/radio.py",
+      "sha256": "09e6371c249513c7aa4e16b08ae8608ee8112560f5cfd3b9a1f98c1ae78cdbe7"
+    },
+    {
+      "path": "psdock/radio_caps.json",
+      "sha256": "af0dd306ee23d343991905d27320d67d56ea93a734057bbb6e505f4c2d48bae0"
+    },
+    {
+      "path": "psdock/rf_scope.py",
+      "sha256": "86541a291b70d6544a62dc72511a6bbfb5cc377500da983ab2c6003446436de2"
+    },
+    {
+      "path": "psdock/scope.py",
+      "sha256": "e7b49250c195e7daeeb8ea0468285295c78b2836ff81806c469aea3f5917bc52"
+    },
+    {
+      "path": "psdock/scope_controls.py",
+      "sha256": "f451bb9a100ffbe9bd5e83097a5360c88c75a28df7ea12c2eb2d1931f6181a1b"
+    },
+    {
+      "path": "psdock/settings_ui.py",
+      "sha256": "12d899a048b8a8d8a16035ab7f6539314ba7c9e02715966cbff5de48104a1e69"
+    },
+    {
+      "path": "psdock/tuning_dial.py",
+      "sha256": "80fdd341cbb34961a62e99fc8cacb055758b4d97c03bc69786a47d769728ef92"
+    },
+    {
+      "path": "psdock/update_ui.py",
+      "sha256": "7f776cb3be989f7cf4a75e859c64fb3d2bac753e9f59e1051089182d3cbeb1ea"
+    },
+    {
+      "path": "psdock/updater.py",
+      "sha256": "0ff9673afed791c572b58b5533cef7a8678e09dd26c1bdd3c636f28fb5b127c8"
+    },
+    {
+      "path": "psdock/widgets.py",
+      "sha256": "f7aba7e04460c9617f69a978cee736452f095ecd8bca499ea7fdc83952ff31cf"
+    },
+    {
+      "path": "psdock/window_chrome.py",
+      "sha256": "1c812998fe26b10f0a9430d8134c8c95dc839c343f3bc57b1542f2670dbc8cda"
+    },
+    {
+      "path": "psdock/workspace.py",
+      "sha256": "b8784e837976c98ea3e9500acdf9c82aa988ed68c5834a7e8b64b2e2feb6bb2e"
+    },
+    {
+      "path": "requirements-build.txt",
+      "sha256": "e1ffd8537aef74381c9cec6c739efe57275c0e859058932fa910975fab9088b3"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "e85a2c2b4b6cd5f6a039c0f65e126a28ebec122e594a974146d34399a27378d2"
+    },
+    {
+      "path": "runtime/ftdi/FTDI_NOTICES.txt",
+      "sha256": "91280ca9e6e50e696e6b6ea91bf314f2ee1d0ff81b4d155237f02f1597e854ea"
+    },
+    {
+      "path": "runtime/ftdi/LibFT4222-64.dll",
+      "sha256": "9b9e381e87b44084e03eb9d22d1c87a5f9edbaaeed897e749031506307c390b5"
+    },
+    {
+      "path": "runtime/ftdi/LibFT4222.h",
+      "sha256": "a5a8234e15153d01da248283cfbbd77b1ab4d13b6bdf729fa7ac46c3bd2fd77d"
+    },
+    {
+      "path": "runtime/ftdi/README.txt",
+      "sha256": "bc816fb2623acc6ee3f44027805cf58db4ef07738f72d4e8c1554919c73a63ca"
+    },
+    {
+      "path": "runtime/ftdi/bundle.json",
+      "sha256": "75519eaadddacfa32b60d889685c492fef569443ff8c55bd11e098565c6e5f99"
+    },
+    {
+      "path": "runtime/ftdi/ftd2xx.dll",
+      "sha256": "774af8b12c85d03562742acdf222af5e0432167bf107ba4b260757e4a5e36866"
+    },
+    {
+      "path": "runtime/ftdi/ftd2xx.h",
+      "sha256": "36664b682bc090a7b375b02d2432800492a48a2ba47f1790bfcbcc1e44334812"
+    },
+    {
+      "path": "runtime/ftdi/python-ft4222-LICENSE.txt",
+      "sha256": "b92a0d3872700cb0883abaaaf8facf91367e0aa005d5be4796f1db534b7aa661"
+    },
+    {
+      "path": "runtime/hamlib/COPYING.LIB.txt",
+      "sha256": "1e7e6bae5a5bde32f1ae5a7c37a082d1ab03cf89354f7f936ac40be9e39a6531"
+    },
+    {
+      "path": "runtime/hamlib/COPYING.txt",
+      "sha256": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b"
+    },
+    {
+      "path": "runtime/hamlib/LICENSE.txt",
+      "sha256": "11be2f3fa1e8556e2695f264f44a541c9337a16d7b369e4eee2f2752debd4bac"
+    },
+    {
+      "path": "runtime/hamlib/README.w64-bin.txt",
+      "sha256": "8763ac20e2e4cd66adf933706bf737cbc004e075a234b66decb01325d26ceeff"
+    },
+    {
+      "path": "runtime/hamlib/THIRD_PARTY_NOTICES.txt",
+      "sha256": "76394616eb148d9c7709360a875967eec0cb05d570b51571e22b677de31e9596"
+    },
+    {
+      "path": "runtime/hamlib/VERSION.txt",
+      "sha256": "964bf9b089d1e1c9474f4baab1c909ee2affc1fea9464eceaf5d3b8d2ce555f4"
+    },
+    {
+      "path": "runtime/hamlib/WINPTHREADS_NOTICE.txt",
+      "sha256": "c9dcbae5330eb3e87c70f1a8e0a90913595b5535ffbec59e971089249f5b4313"
+    },
+    {
+      "path": "runtime/hamlib/bundle.json",
+      "sha256": "eb380c437d4217b8f184a2739af5ca7d3d99e0c90d79e08f1560cc60d1aa9476"
+    },
+    {
+      "path": "runtime/hamlib/hamlib-4.7.2.tar.gz",
+      "sha256": "ae1fcf2dbc80ea0786ea8f047b09399c3f7737d1930442f61a031708ed33e88f"
+    },
+    {
+      "path": "runtime/hamlib/libhamlib-4.dll",
+      "sha256": "72f09e0bc1118c11ae0652612d58bd04ba620c4dcf2d4181d8dc39d4af60d28e"
+    },
+    {
+      "path": "runtime/hamlib/libusb-1.0.dll",
+      "sha256": "86d5d599c427d5c168bea98f24584520be6187df142dd0ff1def4a834848a0a2"
+    },
+    {
+      "path": "runtime/hamlib/libwinpthread-1.dll",
+      "sha256": "fc3cd567190f3f24e8201c2e1602f7d1f1e583a572efb7dbd8746d7928538e94"
+    },
+    {
+      "path": "tests/test_audio.py",
+      "sha256": "c1fd8a14c219a92d782fd1a1ba78b7f6e47764e0d65de782f39b191745f2d67c"
+    },
+    {
+      "path": "tests/test_core.py",
+      "sha256": "7924c97f9f23bd94c970f38a449ccc8f16f2131966183f61a98ebf5c912ddedf"
+    },
+    {
+      "path": "tests/test_features.py",
+      "sha256": "0686a202298ac71b932a8b9a1ea920f556b19e4d2dbd36a186764270fb04b3e0"
+    },
+    {
+      "path": "tests/test_font_layout_035.py",
+      "sha256": "1b1efe1cbbeae83b5d206b6a37021c00248f945098d5e9717a528044a911af93"
+    },
+    {
+      "path": "tests/test_hamlib.py",
+      "sha256": "b21627f446a6a1aed9b2e2b1ebefbdad3c7a2853b91fdcce333e747257789f78"
+    },
+    {
+      "path": "tests/test_panels_034.py",
+      "sha256": "6d6b58f12f96516b567be65f7b68e6be2ab8fb381e17b1fb687765f474235b33"
+    },
+    {
+      "path": "tests/test_preview.py",
+      "sha256": "672519ef5448659280a6f19251a652eef59159634e52e8e387e572c918e99f9b"
+    },
+    {
+      "path": "tests/test_radio.py",
+      "sha256": "f49e9744849a2e2b7e65632e196c25f29d917290cdc471922449d840c3602e1b"
+    },
+    {
+      "path": "tests/test_recovery.py",
+      "sha256": "7f98457da7db254b2799b59647268134ab32dc247bef0a2148fabc3efc4ce990"
+    },
+    {
+      "path": "tests/test_review_038.py",
+      "sha256": "a38d392e91b27ad4e96ad2c78ac80066315433914e1d66467c91fe1cf48c695a"
+    },
+    {
+      "path": "tests/test_revision_035.py",
+      "sha256": "24a9efec4fe176fc53d63727c73cc5f29e51610bf53313f54bbfc4d18f5f3827"
+    },
+    {
+      "path": "tests/test_revision_036.py",
+      "sha256": "2e54cf9b6fc72824871ec4b45860be2d89060e896c3a1208a295c658d37d8e42"
+    },
+    {
+      "path": "tests/test_revision_038.py",
+      "sha256": "c1cf4378c76e0b20053ae9c3cf520e15d47ca8e485ca3340e6c74e8ec8134787"
+    },
+    {
+      "path": "tests/test_rx_rows_035.py",
+      "sha256": "c9350fda8c0ad8063e980e1ee01e56ffefde8c2eb61522be36fb45d74f127228"
+    },
+    {
+      "path": "tests/test_scope_037.py",
+      "sha256": "3c9b4c27fd97150b15597e54e0941af4e3c0e2604ab8537b66339203ba1e90e5"
+    },
+    {
+      "path": "tests/test_settings_032.py",
+      "sha256": "e6342253d244e075b97018c24fb78e762be550f159247afa8ccd9af0bcb7ab62"
+    },
+    {
+      "path": "tests/test_ui.py",
+      "sha256": "7bb0add9b76fcaa89e65e20bdf3cac3c07f5054e43d394b68ce9f5acf5546010"
+    },
+    {
+      "path": "tests/test_update_ui_033.py",
+      "sha256": "1d34e7d2e0d3b15be4f5b98625621d2b0b10bdc9a95c8c474a2dbf28bf9a3b89"
+    },
+    {
+      "path": "tests/test_updater.py",
+      "sha256": "6ca0d974d6d9c45aae7870d32dd7865bc43d53f3a53e15ab98a26d9fed3237ba"
+    },
+    {
+      "path": "tests/validation_032.txt",
+      "sha256": "5e4127bc02017c32fa838f96d5d536ec664eaff5895f73e4e6849b814a2d3cb9"
+    },
+    {
+      "path": "tests/validation_032_hamlib_native.txt",
+      "sha256": "10c6452d1960aa553d490844fac5dc13ffcf8ff61e82e55a315f9be22920ad82"
+    },
+    {
+      "path": "tests/validation_033.txt",
+      "sha256": "028e62bcd8e31f88767edd7c5e82123842003311423c68a1f87fe0094f612edb"
+    },
+    {
+      "path": "tests/validation_033_update.txt",
+      "sha256": "3b5af121916a96245c3707cc8a4cbf3c4f029a9409b9fe5c1763fe1b653e3904"
+    },
+    {
+      "path": "tests/validation_034.txt",
+      "sha256": "8ec6ea24a1a2b742812a36160520485f7e14088f8f5a80f70695184e7a0e5401"
+    },
+    {
+      "path": "tests/validation_034_update.txt",
+      "sha256": "00f0b2f21245a83da21b6154a0f8a22fb818ef38fb3b549a7c6ca2d6aadc67b6"
+    },
+    {
+      "path": "tests/validation_035.txt",
+      "sha256": "ef2cd88441117957c44067dfe118e6191b6f8b9c66f6ba5b9fb8a05e36878e0d"
+    },
+    {
+      "path": "tests/validation_035_fix1.txt",
+      "sha256": "86c83188716e171031d5fe170e1dda2a673597285f2121610ecd0f4856ef7c06"
+    },
+    {
+      "path": "tests/validation_035_fix1_scale.txt",
+      "sha256": "3a7b2be8237c6b37411e3dfeff2146704a6e07de83a2b1e0d8232f42f498b646"
+    },
+    {
+      "path": "tests/validation_035_fix2.txt",
+      "sha256": "66334fe4675e9dfba44eab67c41a23f2bf6baa9f1982dc97aedac4d72c915b37"
+    },
+    {
+      "path": "tests/validation_035_fix2_scale.txt",
+      "sha256": "fed6e7a529d068f398247c925687c875e9f9cbd96f79a0dc4f5591a6be087485"
+    },
+    {
+      "path": "tests/validation_035_fix3.txt",
+      "sha256": "ba78a0e2f1cd939a29be482702589364af4068dc9f8996b5ca47f880fc0a8b4a"
+    },
+    {
+      "path": "tests/validation_035_fix3_fonts.txt",
+      "sha256": "97ff98427635fdf2a2a5efd84461350f522cc3456d6764494c6b2c79226ea5f4"
+    },
+    {
+      "path": "tests/validation_036.txt",
+      "sha256": "4b7051b84c6c7c21e6a4ec59dd0544d2d407df372717d337e82064ec4236dc0c"
+    },
+    {
+      "path": "tests/validation_036_lifecycle.txt",
+      "sha256": "fb447769dc3db0d1eb08dd0b8fb222ee31dac934a4b533e3e6329baa8309fb37"
+    },
+    {
+      "path": "tests/validation_036_scale.txt",
+      "sha256": "00d6d20fb636d9f0d084cc91d1159b5daa74afe1d31760e64a668eb18538b773"
+    },
+    {
+      "path": "tests/validation_037.txt",
+      "sha256": "f25777d02136d83bbdc1aa523c2a2987489c03f3f781e4374974a3a9e54b12db"
+    },
+    {
+      "path": "tests/validation_037_scale.txt",
+      "sha256": "cdea4544e53a54e350575ede65d9fea131b8071ab6853c9db7b589e3368b22af"
+    },
+    {
+      "path": "tests/validation_038.txt",
+      "sha256": "6992f996ad479aba8a759071e18fb308380bfbee23640446ea2242a3aff33ea5"
+    },
+    {
+      "path": "tests/validation_038_scale.txt",
+      "sha256": "c3cde3fb7204bf68e6a77974bb3817aa103fda22ebdfadd047439aa4999ea779"
+    },
+    {
+      "path": "tests/validation_fix1.txt",
+      "sha256": "2e4db04d42ca2cf0722bd28ebba63ff8b415f6dff3cc71bc69ec38801664a3ba"
+    },
+    {
+      "path": "tests/validation_fix2.txt",
+      "sha256": "0815073b95c248ad9fb2710de95f379b7ad388e4704b6ac7da2408f8b5618a83"
+    },
+    {
+      "path": "tests/validation_result.txt",
+      "sha256": "6e501dd13aeaffd8428f9b89c39f61ad447dcbe93b7cccb443d321702b4f2c25"
+    },
+    {
+      "path": "tools/build.py",
+      "sha256": "e5aac8fc57380aa781bf1f996b9a26841a608dac27a34a972cd941f341409185"
+    },
+    {
+      "path": "tools/check_hamlib_dummy.py",
+      "sha256": "3b7ce5c5856f6208c3476e845102a1af6f7d9a44a3209e0b61f43434e76e5e0f"
+    },
+    {
+      "path": "tools/extract_radio_caps.c",
+      "sha256": "bd60e5a0ab4a97a2db80b70cf90a051c441d493145b7410669bc1dffbdafc828"
+    },
+    {
+      "path": "tools/hamlib_worker_entry.py",
+      "sha256": "6ff9045ed244993adfb5750ee579ba49c25eeccc0a6172ffbdfed7c33d9741ce"
+    },
+    {
+      "path": "tools/package_diff.py",
+      "sha256": "d159fb5636b9e7b540ccbbea73d7579b2db5de31e5b075f496824cd5ec68b0c6"
+    },
+    {
+      "path": "tools/package_source.py",
+      "sha256": "e7c6f135af0cec6340ee32761f2975e94be2cca3e88e015b0e1e9eb741adfcb7"
+    },
+    {
+      "path": "tools/qt_test_environment.py",
+      "sha256": "5272dd02f3363682d33a6222a2d62553372d790ff2208e4829e64a601b42d00c"
+    },
+    {
+      "path": "tools/verify_hamlib.py",
+      "sha256": "a9d98e3d2c994f387f809061e179baf791495853ad6cca1380536e6c1ecc4889"
+    },
+    {
+      "path": "tools/verify_scope.py",
+      "sha256": "3fa8db6a20bb9e499019c08c3d34a3aa64e6bc587e5297c924aff7b0cdd0a2c4"
+    }
+  ]
+}

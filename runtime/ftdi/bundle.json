@@ -1,0 +1,25 @@
+{
+  "product": "FTDI LibFT4222 and D2XX",
+  "platform": "Windows x64",
+  "source_package": "python-ft4222 1.13.0 (PyPI)",
+  "source_files": [
+    {
+      "filename": "ft4222-1.13.0-cp312-cp312-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/ce/ea/fc47e19004d7dd9022d118478b83bace92f8403803f1936f5c86226d9bb2/ft4222-1.13.0-cp312-cp312-win_amd64.whl",
+      "sha256": "d2838db0404d95abb7b1bee415550b05b601c460454328e65961bd74fa1f9acd"
+    },
+    {
+      "filename": "ft4222-1.13.0.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/c1/5e/7a01805cd1dfc9d36f118e5f0b2c82d77809a873b10c3cde1c2200ea46c6/ft4222-1.13.0.tar.gz",
+      "sha256": "0bf8cdd8402aaafb0d4f990f699e9f9b3a81b50fab101781e8c03ef5d8ff69ec"
+    }
+  ],
+  "files": {
+    "LibFT4222.h": "a5a8234e15153d01da248283cfbbd77b1ab4d13b6bdf729fa7ac46c3bd2fd77d",
+    "python-ft4222-LICENSE.txt": "b92a0d3872700cb0883abaaaf8facf91367e0aa005d5be4796f1db534b7aa661",
+    "ftd2xx.h": "36664b682bc090a7b375b02d2432800492a48a2ba47f1790bfcbcc1e44334812",
+    "ftd2xx.dll": "774af8b12c85d03562742acdf222af5e0432167bf107ba4b260757e4a5e36866",
+    "LibFT4222-64.dll": "9b9e381e87b44084e03eb9d22d1c87a5f9edbaaeed897e749031506307c390b5",
+    "FTDI_NOTICES.txt": "91280ca9e6e50e696e6b6ea91bf314f2ee1d0ff81b4d155237f02f1597e854ea"
+  }
+}

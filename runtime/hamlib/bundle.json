@@ -1,0 +1,18 @@
+{
+  "version": "4.7.2",
+  "origin": "PSRTTY 1.14 reference bundle / upstream Hamlib 4.7.2 w64",
+  "upstream_binary_zip_sha256": "8553bc6c5c6032e8debf99c017e98f58fed7e07e7c25d04815dc3e8bbe3304c7",
+  "sha256": {
+    "COPYING.LIB.txt": "1e7e6bae5a5bde32f1ae5a7c37a082d1ab03cf89354f7f936ac40be9e39a6531",
+    "COPYING.txt": "189b1af95d661151e054cea10c91b3d754e4de4d3fecfb074c1fb29476f7167b",
+    "LICENSE.txt": "11be2f3fa1e8556e2695f264f44a541c9337a16d7b369e4eee2f2752debd4bac",
+    "README.w64-bin.txt": "8763ac20e2e4cd66adf933706bf737cbc004e075a234b66decb01325d26ceeff",
+    "THIRD_PARTY_NOTICES.txt": "76394616eb148d9c7709360a875967eec0cb05d570b51571e22b677de31e9596",
+    "VERSION.txt": "964bf9b089d1e1c9474f4baab1c909ee2affc1fea9464eceaf5d3b8d2ce555f4",
+    "WINPTHREADS_NOTICE.txt": "c9dcbae5330eb3e87c70f1a8e0a90913595b5535ffbec59e971089249f5b4313",
+    "hamlib-4.7.2.tar.gz": "ae1fcf2dbc80ea0786ea8f047b09399c3f7737d1930442f61a031708ed33e88f",
+    "libhamlib-4.dll": "72f09e0bc1118c11ae0652612d58bd04ba620c4dcf2d4181d8dc39d4af60d28e",
+    "libusb-1.0.dll": "86d5d599c427d5c168bea98f24584520be6187df142dd0ff1def4a834848a0a2",
+    "libwinpthread-1.dll": "fc3cd567190f3f24e8201c2e1602f7d1f1e583a572efb7dbd8746d7928538e94"
+  }
+}

@@ -1,0 +1,27 @@
+qt.multimedia.symbolsresolver: Couldn't load pipewire-0.3 library
+qt.multimedia.symbolsresolver: Couldn't resolve pipewire-0.3 symbols
+test_cancel_running_worker_is_cooperative_and_does_not_apply (test_update_ui_033.DialogUpdate033Tests.test_cancel_running_worker_is_cooperative_and_does_not_apply) ... ok
+test_modal_select_ok_validates_and_automatically_launches_once (test_update_ui_033.DialogUpdate033Tests.test_modal_select_ok_validates_and_automatically_launches_once) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_parent_refuses_shutdown_without_starting_helper (test_update_ui_033.DialogUpdate033Tests.test_parent_refuses_shutdown_without_starting_helper) ... ok
+test_select_and_cancel_does_not_validate_save_or_launch (test_update_ui_033.DialogUpdate033Tests.test_select_and_cancel_does_not_validate_save_or_launch) ... ok
+test_source_mode_validates_without_helper_or_parent_shutdown (test_update_ui_033.DialogUpdate033Tests.test_source_mode_validates_without_helper_or_parent_shutdown) ... ok
+test_wrong_zip_reports_japanese_error_and_buttons_recover (test_update_ui_033.DialogUpdate033Tests.test_wrong_zip_reports_japanese_error_and_buttons_recover) ... ok
+test_dialog_to_parent_exit_to_real_file_update_and_restart_request (test_update_ui_033.UpdateShutdown033Tests.test_dialog_to_parent_exit_to_real_file_update_and_restart_request) ... qt.multimedia.ffmpeg: Using Qt multimedia with FFmpeg version 9.0.1 LGPL version 2.1 or later
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_handoff_waits_for_owned_ptt_off_and_disconnect (test_update_ui_033.UpdateShutdown033Tests.test_handoff_waits_for_owned_ptt_off_and_disconnect) ... ok
+test_helper_launch_failure_leaves_parent_usable (test_update_ui_033.UpdateShutdown033Tests.test_helper_launch_failure_leaves_parent_usable) ... ok
+test_uncertain_ptt_or_save_failure_prevents_handoff (test_update_ui_033.UpdateShutdown033Tests.test_uncertain_ptt_or_save_failure_prevents_handoff) ... ok
+test_bad_payload_never_becomes_ready_or_leaves_stage (test_update_ui_033.UpdateTransaction033Tests.test_bad_payload_never_becomes_ready_or_leaves_stage) ... ok
+test_cancellable_byte_progress_and_partial_stage_cleanup (test_update_ui_033.UpdateTransaction033Tests.test_cancellable_byte_progress_and_partial_stage_cleanup) ... ok
+test_helper_applies_and_restarts_preserving_config (test_update_ui_033.UpdateTransaction033Tests.test_helper_applies_and_restarts_preserving_config) ... ok
+test_helper_wait_failure_never_applies_or_restarts (test_update_ui_033.UpdateTransaction033Tests.test_helper_wait_failure_never_applies_or_restarts) ... ok
+test_same_version_repair_and_identical_rejection (test_update_ui_033.UpdateTransaction033Tests.test_same_version_repair_and_identical_rejection) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.520s
+
+OK

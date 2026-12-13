@@ -1,0 +1,26 @@
+PSDock 0.35 font-environment reproduction (Linux Qt offscreen)
+
+No usable font files: old UI reproduces RX 212x352
+platform offscreen families 3 RX (212, 352) required 198
+preamp row (6, 3, 196, 56) hint (180, 56) hfw196 56 font 
+ choice (0, 0, 196, 56) hfw 56 buttons [('OFF', 42, 42, 36), ('P.AMP1', 78, 78, 72), ('P.AMP2', 78, 78, 72)]
+attenuator row (6, 61, 196, 26) hint (219, 26) hfw196 26 font 
+ choice (39, 0, 157, 26) hfw 26 buttons [('OFF', 42, 52, 36), ('20 dB', 66, 76, 60)]
+ip_plus row (6, 89, 196, 27) hint (56, 27) hfw196 -1 font 
+agc row (6, 118, 196, 56) hint (219, 26) hfw196 56 font 
+ choice (39, 0, 157, 56) hfw 56 buttons [('FAST', 54, 54, 48), ('MID', 42, 42, 36), ('SLOW', 54, 54, 48)]
+
+With system fonts: unchanged UI yields RX 212x172
+platform offscreen families 83 RX (212, 172) required 168
+preamp row (6, 3, 196, 26) hint (180, 26) hfw196 26 font DejaVu Sans
+ choice (0, 0, 196, 26) hfw 26 buttons [('OFF', 33, 43, 23), ('P.AMP1', 55, 65, 43), ('P.AMP2', 55, 65, 43)]
+attenuator row (6, 31, 196, 26) hint (219, 26) hfw196 26 font DejaVu Sans
+ choice (39, 0, 157, 26) hfw 26 buttons [('OFF', 33, 43, 23), ('20 dB', 45, 55, 35)]
+ip_plus row (6, 59, 196, 27) hint (56, 27) hfw196 -1 font DejaVu Sans
+agc row (6, 88, 196, 26) hint (219, 26) hfw196 26 font DejaVu Sans
+ choice (39, 0, 157, 26) hfw 26 buttons [('FAST', 39, 49, 29), ('MID', 32, 42, 23), ('SLOW', 45, 55, 35)]
+
+New test preflight rejects the fontless environment
+EXPECTED: Qt GUI tests cannot measure text: no fonts were loaded. platform=offscreen, QT_QPA_FONTDIR=<unset>. For Windows offscreen tests, QT_QPA_FONTDIR must point to the installed Windows Fonts directory. This is a test environment error, not a panel-size failure.
+
+Windows offscreen font-directory selection, explicit override preservation, and native-platform isolation were separately checked with a simulated Windows environment. Windows execution itself remains unverified.

@@ -1,0 +1,17 @@
+{
+  "family": "Noto Sans JP",
+  "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+  "license": "SIL Open Font License 1.1",
+  "sources": {
+    "NotoSansJP-Regular.otf": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/SubsetOTF/JP/NotoSansJP-Regular.otf",
+    "NotoSansJP-Bold.otf": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/SubsetOTF/JP/NotoSansJP-Bold.otf"
+  },
+  "license_url": "https://github.com/notofonts/noto-cjk/blob/main/Sans/LICENSE",
+  "modified": false,
+  "files": {
+    "NotoSansJP-Regular.otf": "dff723ba59d57d136764a04b9b2d03205544f7cd785a711442d6d2d085ac5073",
+    "NotoSansJP-Bold.otf": "1b0edfb500b73a4fa8a4fcaae1bbbd403994e08e73e3e0da37e70d3853f42c5f",
+    "OFL.txt": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+    "NOTICE.txt": "d821a5285417eaae9cda5f4bf788af459aafee371cb9540ac4bdbf4cb7ecdf85"
+  }
+}

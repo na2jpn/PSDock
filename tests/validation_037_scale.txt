@@ -1,0 +1,41 @@
+qt.multimedia.symbolsresolver: Couldn't load pipewire-0.3 library
+qt.multimedia.symbolsresolver: Couldn't resolve pipewire-0.3 symbols
+[Qt tests] platform=offscreen; bundled font=Noto Sans JP
+test_ambiguous_or_multi_profile_device_is_never_opened (test_scope_037.Ft710WorkerTests.test_ambiguous_or_multi_profile_device_is_never_opened) ... ok
+test_bundled_dlls_and_notices_verify_and_modified_file_is_rejected (test_scope_037.Ft710WorkerTests.test_bundled_dlls_and_notices_verify_and_modified_file_is_rejected) ... ok
+test_inventory_does_not_open_hardware_and_retains_explicit_serials (test_scope_037.Ft710WorkerTests.test_inventory_does_not_open_hardware_and_retains_explicit_serials) ... ok
+test_real_frames_are_throttled_and_worker_closes_on_stop (test_scope_037.Ft710WorkerTests.test_real_frames_are_throttled_and_worker_closes_on_stop) ... ok
+test_two_profiles_cannot_claim_same_device_and_unplug_releases (test_scope_037.Ft710WorkerTests.test_two_profiles_cannot_claim_same_device_and_unplug_releases) ... ok
+test_905_six_byte_frequency_and_negative_lower_edge (test_scope_037.ScopeProtocolTests.test_905_six_byte_frequency_and_negative_lower_edge) ... ok
+test_common_models_and_7610_different_shape (test_scope_037.ScopeProtocolTests.test_common_models_and_7610_different_shape) ... ok
+test_ft710_uses_packet_frequency_and_rejects_unknown_axis_or_tx (test_scope_037.ScopeProtocolTests.test_ft710_uses_packet_frequency_and_rejects_unknown_axis_or_tx) ... ok
+test_interleaved_receiver_and_three_radio_streams_are_independent (test_scope_037.ScopeProtocolTests.test_interleaved_receiver_and_three_radio_streams_are_independent) ... ok
+test_lan_shape_and_outside_do_not_reuse_old_waveform (test_scope_037.ScopeProtocolTests.test_lan_shape_and_outside_do_not_reuse_old_waveform) ... ok
+test_literal_header_and_bcd_sequence_eleven (test_scope_037.ScopeProtocolTests.test_literal_header_and_bcd_sequence_eleven) ... ok
+test_missing_duplicate_reordered_corrupt_and_expired_frames_never_publish (test_scope_037.ScopeProtocolTests.test_missing_duplicate_reordered_corrupt_and_expired_frames_never_publish) ... ok
+test_model_selection_does_not_claim_new_yaesu_or_all_icom (test_scope_037.ScopeProtocolTests.test_model_selection_does_not_claim_new_yaesu_or_all_icom) ... ok
+test_rejected_scope_option_stops_owned_output_and_905_tunes_above_10ghz (test_scope_037.ScopeSessionTests.test_rejected_scope_option_stops_owned_output_and_905_tunes_above_10ghz) ... ok
+test_scope_nak_or_timeout_does_not_disconnect_control (test_scope_037.ScopeSessionTests.test_scope_nak_or_timeout_does_not_disconnect_control) ... ok
+test_stale_disconnect_and_test_only_clear_scope (test_scope_037.ScopeSessionTests.test_stale_disconnect_and_test_only_clear_scope) ... ok
+test_startup_readonly_scope_does_not_key_ptt_and_uses_optional_ack (test_scope_037.ScopeSessionTests.test_startup_readonly_scope_does_not_key_ptt_and_uses_optional_ack) ... ok
+test_unsolicited_waveform_never_finishes_meter_request_or_restarts_deadline (test_scope_037.ScopeSessionTests.test_unsolicited_waveform_never_finishes_meter_request_or_restarts_deadline) ... ok
+test_connection_colour_and_left_bounds_right_scroll (test_scope_037.ScopeWindowTests.test_connection_colour_and_left_bounds_right_scroll) ... qt.multimedia.ffmpeg: Using Qt multimedia with FFmpeg version 9.0.1 LGPL version 2.1 or later
+socket(): Operation not permitted
+socket(): Operation not permitted
+PulseAudioService: pa_context_connect() failed
+ok
+test_ft710_settings_inventory_selects_exact_serial_without_opening_device (test_scope_037.ScopeWindowTests.test_ft710_settings_inventory_selects_exact_serial_without_opening_device) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_history_resets_on_source_or_frequency_bounds_change_and_is_bounded (test_scope_037.ScopeWindowTests.test_history_resets_on_source_or_frequency_bounds_change_and_is_bounded) ... ok
+test_rf_click_tunes_using_reported_bounds_and_source_preference_survives_save (test_scope_037.ScopeWindowTests.test_rf_click_tunes_using_reported_bounds_and_source_preference_survives_save) ... ok
+test_rf_survives_audio_stop_and_af_selection_replaces_data (test_scope_037.ScopeWindowTests.test_rf_survives_audio_stop_and_af_selection_replaces_data) ... ok
+test_scope_controls_fit_single_and_triple_and_labels_indicate_actual_source (test_scope_037.ScopeWindowTests.test_scope_controls_fit_single_and_triple_and_labels_indicate_actual_source) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 3.412s
+
+OK

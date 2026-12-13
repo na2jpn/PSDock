@@ -1,0 +1,35 @@
+qt.multimedia.symbolsresolver: Couldn't load pipewire-0.3 library
+qt.multimedia.symbolsresolver: Couldn't resolve pipewire-0.3 symbols
+[Qt tests] platform=offscreen; bundled font=Noto Sans JP
+test_compact_pushes_folded_panels_and_saved_layout_restores (test_revision_038.Layout038Tests.test_compact_pushes_folded_panels_and_saved_layout_restores) ... qt.multimedia.ffmpeg: Using Qt multimedia with FFmpeg version 9.0.1 LGPL version 2.1 or later
+socket(): Operation not permitted
+socket(): Operation not permitted
+PulseAudioService: pa_context_connect() failed
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_floating_resize_does_not_push_docked_panels (test_revision_038.Layout038Tests.test_floating_resize_does_not_push_docked_panels) ... ok
+test_hub_checks_visible_states_number_click_space_and_disabled (test_revision_038.Layout038Tests.test_hub_checks_visible_states_number_click_space_and_disabled) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_left_overflow_rolls_back_all_moves_and_shows_short_limit_once (test_revision_038.Layout038Tests.test_left_overflow_rolls_back_all_moves_and_shows_short_limit_once) ... ok
+test_menus_remove_samples_ignore_legacy_flag_and_separate_update (test_revision_038.Layout038Tests.test_menus_remove_samples_ignore_legacy_flag_and_separate_update) ... This plugin does not support propagateSizeHints()
+ok
+test_no_snap_uses_exact_collision_distance_and_ignores_hidden_panels (test_revision_038.Layout038Tests.test_no_snap_uses_exact_collision_distance_and_ignores_hidden_panels) ... ok
+test_right_expansion_moves_colliders_and_extends_scroll_only (test_revision_038.Layout038Tests.test_right_expansion_moves_colliders_and_extends_scroll_only) ... ok
+test_rx_labels_order_and_vfo_divider_fit_one_cell (test_revision_038.Layout038Tests.test_rx_labels_order_and_vfo_divider_fit_one_cell) ... ok
+test_single_scope_expansion_pushes_whole_chain_and_shrink_keeps_gaps (test_revision_038.Layout038Tests.test_single_scope_expansion_pushes_whole_chain_and_shrink_keeps_gaps) ... ok
+test_theme_gradient_changes_with_all_eight_themes (test_revision_038.Layout038Tests.test_theme_gradient_changes_with_all_eight_themes) ... ok
+test_power_values_and_ticks_are_unitless_for_all_ranges (test_revision_038.ScopeAndMeter038Tests.test_power_values_and_ticks_are_unitless_for_all_ranges) ... ok
+test_rendered_weak_rf_history_is_blue_and_no_input_does_not_show_history (test_revision_038.ScopeAndMeter038Tests.test_rendered_weak_rf_history_is_blue_and_no_input_does_not_show_history) ... ok
+test_weak_rf_codes_have_distinct_blue_levels_while_af_floor_is_unchanged (test_revision_038.ScopeAndMeter038Tests.test_weak_rf_codes_have_distinct_blue_levels_while_af_floor_is_unchanged) ... ok
+test_native_fonts_preserve_single_and_triple_reference_layout (test_font_layout_035.NativeFontLayoutTests.test_native_fonts_preserve_single_and_triple_reference_layout) ... ok
+test_text_that_cannot_fit_still_wraps_without_hiding_options (test_rx_rows_035.CompactRxRowsTests.test_text_that_cannot_fit_still_wraps_without_hiding_options) ... ok
+test_wider_native_text_keeps_rx_readable_in_one_cell (test_rx_rows_035.CompactRxRowsTests.test_wider_native_text_keeps_rx_readable_in_one_cell) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 53.501s
+
+OK

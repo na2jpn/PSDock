@@ -1,0 +1,20 @@
+qt.multimedia.symbolsresolver: Couldn't load pipewire-0.3 library
+qt.multimedia.symbolsresolver: Couldn't resolve pipewire-0.3 symbols
+[Qt tests] platform=offscreen; bundled font=Noto Sans JP
+test_about_has_font_notice_and_dialog_caption_inherits_theme (test_revision_036.Revision036Tests.test_about_has_font_notice_and_dialog_caption_inherits_theme) ... qt.multimedia.ffmpeg: Using Qt multimedia with FFmpeg version 9.0.1 LGPL version 2.1 or later
+socket(): Operation not permitted
+socket(): Operation not permitted
+PulseAudioService: pa_context_connect() failed
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_all_eight_caption_colours_and_floating_panel_own_theme (test_revision_036.Revision036Tests.test_all_eight_caption_colours_and_floating_panel_own_theme) ... ok
+test_caption_actions_move_resize_maximize_and_honour_close_rejection (test_revision_036.Revision036Tests.test_caption_actions_move_resize_maximize_and_honour_close_rejection) ... ok
+test_caption_does_not_retain_a_closed_window_until_cyclic_gc (test_revision_036.Revision036Tests.test_caption_does_not_retain_a_closed_window_until_cyclic_gc) ... This plugin does not support propagateSizeHints()
+ok
+test_fontless_offscreen_process_uses_bundled_font_and_one_cell_rx (test_revision_036.Revision036Tests.test_fontless_offscreen_process_uses_bundled_font_and_one_cell_rx) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 4.667s
+
+OK

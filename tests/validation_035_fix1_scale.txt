@@ -1,0 +1,42 @@
+Qt scale 1.5
+qt.multimedia.symbolsresolver: Couldn't load pipewire-0.3 library
+qt.multimedia.symbolsresolver: Couldn't resolve pipewire-0.3 symbols
+test_single_reference_and_fixed_left_no_scroll (test_revision_035.Layout035Tests.test_single_reference_and_fixed_left_no_scroll) ... qt.multimedia.ffmpeg: Using Qt multimedia with FFmpeg version 9.0.1 LGPL version 2.1 or later
+socket(): Operation not permitted
+socket(): Operation not permitted
+PulseAudioService: pa_context_connect() failed
+ok
+test_triple_reference_and_reset_positions (test_revision_035.Layout035Tests.test_triple_reference_and_reset_positions) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 4.905s
+
+OK
+
+Qt scales 1.25, 2.0
+qt.multimedia.symbolsresolver: Couldn't load pipewire-0.3 library
+qt.multimedia.symbolsresolver: Couldn't resolve pipewire-0.3 symbols
+test_single_reference_and_fixed_left_no_scroll (test_revision_035.Layout035Tests.test_single_reference_and_fixed_left_no_scroll) ... qt.multimedia.ffmpeg: Using Qt multimedia with FFmpeg version 9.0.1 LGPL version 2.1 or later
+socket(): Operation not permitted
+socket(): Operation not permitted
+PulseAudioService: pa_context_connect() failed
+ok
+test_triple_reference_and_reset_positions (test_revision_035.Layout035Tests.test_triple_reference_and_reset_positions) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 4.936s
+
+OK
+qt.multimedia.symbolsresolver: Couldn't load pipewire-0.3 library
+qt.multimedia.symbolsresolver: Couldn't resolve pipewire-0.3 symbols
+test_single_reference_and_fixed_left_no_scroll (test_revision_035.Layout035Tests.test_single_reference_and_fixed_left_no_scroll) ... qt.multimedia.ffmpeg: Using Qt multimedia with FFmpeg version 9.0.1 LGPL version 2.1 or later
+socket(): Operation not permitted
+socket(): Operation not permitted
+PulseAudioService: pa_context_connect() failed
+ok
+test_triple_reference_and_reset_positions (test_revision_035.Layout035Tests.test_triple_reference_and_reset_positions) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 5.140s
+
+OK

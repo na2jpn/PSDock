@@ -1,0 +1,9 @@
+Noto Sans JP Regular / Bold
+
+© 2014-2021 Adobe (http://www.adobe.com/).
+
+Licensed under the SIL Open Font License, Version 1.1.
+See OFL.txt for the full license.
+
+These official font files are redistributed without modification.
+Source: https://github.com/notofonts/noto-cjk/tree/main/Sans/SubsetOTF/JP

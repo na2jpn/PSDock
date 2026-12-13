@@ -1,0 +1,1 @@
+Hamlib native Dummy: frequency/mode/float level/function/RIT/PTT readbacks, capabilities and all 13 target model aliases passed.

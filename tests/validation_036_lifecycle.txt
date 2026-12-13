@@ -1,0 +1,119 @@
+[Qt tests] platform=offscreen; bundled font=Noto Sans JP
+qt.multimedia.symbolsresolver: Couldn't load pipewire-0.3 library
+qt.multimedia.symbolsresolver: Couldn't resolve pipewire-0.3 symbols
+test_native_fonts_preserve_single_and_triple_reference_layout (test_font_layout_035.NativeFontLayoutTests.test_native_fonts_preserve_single_and_triple_reference_layout) ... qt.multimedia.ffmpeg: Using Qt multimedia with FFmpeg version 9.0.1 LGPL version 2.1 or later
+socket(): Operation not permitted
+socket(): Operation not permitted
+PulseAudioService: pa_context_connect() failed
+ok
+test_about_has_font_notice_and_dialog_caption_inherits_theme (test_revision_036.Revision036Tests.test_about_has_font_notice_and_dialog_caption_inherits_theme) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_all_eight_caption_colours_and_floating_panel_own_theme (test_revision_036.Revision036Tests.test_all_eight_caption_colours_and_floating_panel_own_theme) ... ok
+test_caption_actions_move_resize_maximize_and_honour_close_rejection (test_revision_036.Revision036Tests.test_caption_actions_move_resize_maximize_and_honour_close_rejection) ... ok
+test_caption_does_not_retain_a_closed_window_until_cyclic_gc (test_revision_036.Revision036Tests.test_caption_does_not_retain_a_closed_window_until_cyclic_gc) ... This plugin does not support propagateSizeHints()
+ok
+test_fontless_offscreen_process_uses_bundled_font_and_one_cell_rx (test_revision_036.Revision036Tests.test_fontless_offscreen_process_uses_bundled_font_and_one_cell_rx) ... ok
+test_inactive_profiles_remain_disabled_but_overview_is_available (test_ui.UnifiedTabTests.test_inactive_profiles_remain_disabled_but_overview_is_available) ... ok
+test_selection_restores_in_preview_and_after_language_change (test_ui.UnifiedTabTests.test_selection_restores_in_preview_and_after_language_change) ... ok
+test_toolbar_navigation_replaces_tab_bar (test_ui.UnifiedTabTests.test_toolbar_navigation_replaces_tab_bar) ... ok
+test_float_hide_restore_and_roundtrip (test_ui.WorkspaceTests.test_float_hide_restore_and_roundtrip) ... This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+ok
+test_language_switch_keeps_frequency (test_ui.WorkspaceTests.test_language_switch_keeps_frequency) ... ok
+test_no_transmit_controls_enabled (test_ui.WorkspaceTests.test_no_transmit_controls_enabled) ... ok
+test_settings_single_instance_cancel_and_commit (test_ui.WorkspaceTests.test_settings_single_instance_cancel_and_commit) ... This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+ok
+test_single_triple_state_independence_and_swap (test_ui.WorkspaceTests.test_single_triple_state_independence_and_swap) ... This plugin does not support propagateSizeHints()
+ok
+test_dialog_to_parent_exit_to_real_file_update_and_restart_request (test_update_ui_033.UpdateShutdown033Tests.test_dialog_to_parent_exit_to_real_file_update_and_restart_request) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_handoff_waits_for_owned_ptt_off_and_disconnect (test_update_ui_033.UpdateShutdown033Tests.test_handoff_waits_for_owned_ptt_off_and_disconnect) ... ok
+test_helper_launch_failure_leaves_parent_usable (test_update_ui_033.UpdateShutdown033Tests.test_helper_launch_failure_leaves_parent_usable) ... ok
+test_uncertain_ptt_or_save_failure_prevents_handoff (test_update_ui_033.UpdateShutdown033Tests.test_uncertain_ptt_or_save_failure_prevents_handoff) ... ok
+test_dialog_to_parent_exit_to_real_file_update_and_restart_request (test_update_ui_033.UpdateShutdown033Tests.test_dialog_to_parent_exit_to_real_file_update_and_restart_request) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_handoff_waits_for_owned_ptt_off_and_disconnect (test_update_ui_033.UpdateShutdown033Tests.test_handoff_waits_for_owned_ptt_off_and_disconnect) ... ok
+test_helper_launch_failure_leaves_parent_usable (test_update_ui_033.UpdateShutdown033Tests.test_helper_launch_failure_leaves_parent_usable) ... ok
+test_uncertain_ptt_or_save_failure_prevents_handoff (test_update_ui_033.UpdateShutdown033Tests.test_uncertain_ptt_or_save_failure_prevents_handoff) ... ok
+test_dialog_to_parent_exit_to_real_file_update_and_restart_request (test_update_ui_033.UpdateShutdown033Tests.test_dialog_to_parent_exit_to_real_file_update_and_restart_request) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_handoff_waits_for_owned_ptt_off_and_disconnect (test_update_ui_033.UpdateShutdown033Tests.test_handoff_waits_for_owned_ptt_off_and_disconnect) ... ok
+test_helper_launch_failure_leaves_parent_usable (test_update_ui_033.UpdateShutdown033Tests.test_helper_launch_failure_leaves_parent_usable) ... ok
+test_uncertain_ptt_or_save_failure_prevents_handoff (test_update_ui_033.UpdateShutdown033Tests.test_uncertain_ptt_or_save_failure_prevents_handoff) ... ok
+test_dialog_to_parent_exit_to_real_file_update_and_restart_request (test_update_ui_033.UpdateShutdown033Tests.test_dialog_to_parent_exit_to_real_file_update_and_restart_request) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_handoff_waits_for_owned_ptt_off_and_disconnect (test_update_ui_033.UpdateShutdown033Tests.test_handoff_waits_for_owned_ptt_off_and_disconnect) ... ok
+test_helper_launch_failure_leaves_parent_usable (test_update_ui_033.UpdateShutdown033Tests.test_helper_launch_failure_leaves_parent_usable) ... ok
+test_uncertain_ptt_or_save_failure_prevents_handoff (test_update_ui_033.UpdateShutdown033Tests.test_uncertain_ptt_or_save_failure_prevents_handoff) ... ok
+test_dialog_to_parent_exit_to_real_file_update_and_restart_request (test_update_ui_033.UpdateShutdown033Tests.test_dialog_to_parent_exit_to_real_file_update_and_restart_request) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_handoff_waits_for_owned_ptt_off_and_disconnect (test_update_ui_033.UpdateShutdown033Tests.test_handoff_waits_for_owned_ptt_off_and_disconnect) ... ok
+test_helper_launch_failure_leaves_parent_usable (test_update_ui_033.UpdateShutdown033Tests.test_helper_launch_failure_leaves_parent_usable) ... ok
+test_uncertain_ptt_or_save_failure_prevents_handoff (test_update_ui_033.UpdateShutdown033Tests.test_uncertain_ptt_or_save_failure_prevents_handoff) ... ok
+test_dialog_to_parent_exit_to_real_file_update_and_restart_request (test_update_ui_033.UpdateShutdown033Tests.test_dialog_to_parent_exit_to_real_file_update_and_restart_request) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_handoff_waits_for_owned_ptt_off_and_disconnect (test_update_ui_033.UpdateShutdown033Tests.test_handoff_waits_for_owned_ptt_off_and_disconnect) ... ok
+test_helper_launch_failure_leaves_parent_usable (test_update_ui_033.UpdateShutdown033Tests.test_helper_launch_failure_leaves_parent_usable) ... ok
+test_uncertain_ptt_or_save_failure_prevents_handoff (test_update_ui_033.UpdateShutdown033Tests.test_uncertain_ptt_or_save_failure_prevents_handoff) ... ok
+test_dialog_to_parent_exit_to_real_file_update_and_restart_request (test_update_ui_033.UpdateShutdown033Tests.test_dialog_to_parent_exit_to_real_file_update_and_restart_request) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_handoff_waits_for_owned_ptt_off_and_disconnect (test_update_ui_033.UpdateShutdown033Tests.test_handoff_waits_for_owned_ptt_off_and_disconnect) ... ok
+test_helper_launch_failure_leaves_parent_usable (test_update_ui_033.UpdateShutdown033Tests.test_helper_launch_failure_leaves_parent_usable) ... ok
+test_uncertain_ptt_or_save_failure_prevents_handoff (test_update_ui_033.UpdateShutdown033Tests.test_uncertain_ptt_or_save_failure_prevents_handoff) ... ok
+test_dialog_to_parent_exit_to_real_file_update_and_restart_request (test_update_ui_033.UpdateShutdown033Tests.test_dialog_to_parent_exit_to_real_file_update_and_restart_request) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_handoff_waits_for_owned_ptt_off_and_disconnect (test_update_ui_033.UpdateShutdown033Tests.test_handoff_waits_for_owned_ptt_off_and_disconnect) ... ok
+test_helper_launch_failure_leaves_parent_usable (test_update_ui_033.UpdateShutdown033Tests.test_helper_launch_failure_leaves_parent_usable) ... ok
+test_uncertain_ptt_or_save_failure_prevents_handoff (test_update_ui_033.UpdateShutdown033Tests.test_uncertain_ptt_or_save_failure_prevents_handoff) ... ok
+test_dialog_to_parent_exit_to_real_file_update_and_restart_request (test_update_ui_033.UpdateShutdown033Tests.test_dialog_to_parent_exit_to_real_file_update_and_restart_request) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_handoff_waits_for_owned_ptt_off_and_disconnect (test_update_ui_033.UpdateShutdown033Tests.test_handoff_waits_for_owned_ptt_off_and_disconnect) ... ok
+test_helper_launch_failure_leaves_parent_usable (test_update_ui_033.UpdateShutdown033Tests.test_helper_launch_failure_leaves_parent_usable) ... ok
+test_uncertain_ptt_or_save_failure_prevents_handoff (test_update_ui_033.UpdateShutdown033Tests.test_uncertain_ptt_or_save_failure_prevents_handoff) ... ok
+test_dialog_to_parent_exit_to_real_file_update_and_restart_request (test_update_ui_033.UpdateShutdown033Tests.test_dialog_to_parent_exit_to_real_file_update_and_restart_request) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_handoff_waits_for_owned_ptt_off_and_disconnect (test_update_ui_033.UpdateShutdown033Tests.test_handoff_waits_for_owned_ptt_off_and_disconnect) ... ok
+test_helper_launch_failure_leaves_parent_usable (test_update_ui_033.UpdateShutdown033Tests.test_helper_launch_failure_leaves_parent_usable) ... ok
+test_uncertain_ptt_or_save_failure_prevents_handoff (test_update_ui_033.UpdateShutdown033Tests.test_uncertain_ptt_or_save_failure_prevents_handoff) ... ok
+test_dialog_to_parent_exit_to_real_file_update_and_restart_request (test_update_ui_033.UpdateShutdown033Tests.test_dialog_to_parent_exit_to_real_file_update_and_restart_request) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_handoff_waits_for_owned_ptt_off_and_disconnect (test_update_ui_033.UpdateShutdown033Tests.test_handoff_waits_for_owned_ptt_off_and_disconnect) ... ok
+test_helper_launch_failure_leaves_parent_usable (test_update_ui_033.UpdateShutdown033Tests.test_helper_launch_failure_leaves_parent_usable) ... ok
+test_uncertain_ptt_or_save_failure_prevents_handoff (test_update_ui_033.UpdateShutdown033Tests.test_uncertain_ptt_or_save_failure_prevents_handoff) ... ok
+test_dialog_to_parent_exit_to_real_file_update_and_restart_request (test_update_ui_033.UpdateShutdown033Tests.test_dialog_to_parent_exit_to_real_file_update_and_restart_request) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_handoff_waits_for_owned_ptt_off_and_disconnect (test_update_ui_033.UpdateShutdown033Tests.test_handoff_waits_for_owned_ptt_off_and_disconnect) ... ok
+test_helper_launch_failure_leaves_parent_usable (test_update_ui_033.UpdateShutdown033Tests.test_helper_launch_failure_leaves_parent_usable) ... ok
+test_uncertain_ptt_or_save_failure_prevents_handoff (test_update_ui_033.UpdateShutdown033Tests.test_uncertain_ptt_or_save_failure_prevents_handoff) ... ok
+
+----------------------------------------------------------------------
+Ran 62 tests in 49.807s
+
+OK

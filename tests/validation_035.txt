@@ -1,0 +1,151 @@
+qt.multimedia.symbolsresolver: Couldn't load pipewire-0.3 library
+qt.multimedia.symbolsresolver: Couldn't resolve pipewire-0.3 symbols
+test_fft_peak_and_amplitude (test_audio.AudioTests.test_fft_peak_and_amplitude) ... ok
+test_short_or_nonfinite (test_audio.AudioTests.test_short_or_nonfinite) ... ok
+test_stereo_channel_selection (test_audio.AudioTests.test_stereo_channel_selection) ... ok
+test_absent_language_english_and_fresh_japanese (test_core.PersistenceTests.test_absent_language_english_and_fresh_japanese) ... ok
+test_atomic_roundtrip_and_backup_limit (test_core.PersistenceTests.test_atomic_roundtrip_and_backup_limit) ... ok
+test_hub_numbering (test_core.PersistenceTests.test_hub_numbering) ... ok
+test_invalid_config_is_not_overwritten (test_core.PersistenceTests.test_invalid_config_is_not_overwritten) ... ok
+test_repeated_timestamp_keeps_latest_ten_distinct_backups (test_core.PersistenceTests.test_repeated_timestamp_keeps_latest_ten_distinct_backups) ... ok
+test_translation_parity_and_fallback (test_core.PersistenceTests.test_translation_parity_and_fallback) ... ok
+test_connected_controls_and_meter_values (test_features.FeatureTests.test_connected_controls_and_meter_values) ... qt.multimedia.ffmpeg: Using Qt multimedia with FFmpeg version 9.0.1 LGPL version 2.1 or later
+socket(): Operation not permitted
+socket(): Operation not permitted
+PulseAudioService: pa_context_connect() failed
+ok
+test_guides_assets_and_timezone_data (test_features.FeatureTests.test_guides_assets_and_timezone_data) ... This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+ok
+test_image_preparation (test_features.FeatureTests.test_image_preparation) ... ok
+test_three_radio_independent_scroll_and_state (test_features.FeatureTests.test_three_radio_independent_scroll_and_state) ... ok
+test_capabilities_scaling_rejection_and_readback (test_hamlib.HamlibTests.test_capabilities_scaling_rejection_and_readback) ... ok
+test_model_list_and_arguments_no_guessed_ids (test_hamlib.HamlibTests.test_model_list_and_arguments_no_guessed_ids) ... ok
+test_owned_process_stop_and_occupied_port_refusal (test_hamlib.HamlibTests.test_owned_process_stop_and_occupied_port_refusal) ... ok
+test_ptt_off_rejection_during_shutdown_is_bounded (test_hamlib.HamlibTests.test_ptt_off_rejection_during_shutdown_is_bounded) ... ok
+test_query_async_cancel_timeout_and_failed_start (test_hamlib.HamlibTests.test_query_async_cancel_timeout_and_failed_start) ... ok
+test_tab_separated_capability_output (test_hamlib.HamlibTests.test_tab_separated_capability_output) ... ok
+test_version_series_order (test_hamlib.HamlibTests.test_version_series_order) ... ok
+test_automatic_capture_tracks_explicit_ids_and_never_defaults_or_keys_tx (test_panels_034.AudioLifecycle034Tests.test_automatic_capture_tracks_explicit_ids_and_never_defaults_or_keys_tx) ... ok
+test_all_parts_can_reach_usable_minimum_and_collapse_restores_it (test_panels_034.Canvas034Tests.test_all_parts_can_reach_usable_minimum_and_collapse_restores_it) ... ok
+test_blank_canvas_rectangles_survive_resize_and_save_reload (test_panels_034.Canvas034Tests.test_blank_canvas_rectangles_survive_resize_and_save_reload) ... This plugin does not support propagateSizeHints()
+ok
+test_float_return_keeps_reserved_canvas_rectangle (test_panels_034.Canvas034Tests.test_float_return_keeps_reserved_canvas_rectangle) ... ok
+test_frequency_font_scales_badges_follow_feedback_and_no_quick_connect (test_panels_034.Canvas034Tests.test_frequency_font_scales_badges_follow_feedback_and_no_quick_connect) ... ok
+test_history_is_a_scrollable_document_window_and_about_has_no_history (test_panels_034.Canvas034Tests.test_history_is_a_scrollable_document_window_and_about_has_no_history) ... ok
+test_legacy_settings_preserve_visibility_and_keep_original_dock_state (test_panels_034.Canvas034Tests.test_legacy_settings_preserve_visibility_and_keep_original_dock_state) ... ok
+test_minimum_notice_only_when_attempted_and_grip_at_real_corner (test_panels_034.Canvas034Tests.test_minimum_notice_only_when_attempted_and_grip_at_real_corner) ... ok
+test_mouse_drag_and_grip_do_not_reflow_neighbours (test_panels_034.Canvas034Tests.test_mouse_drag_and_grip_do_not_reflow_neighbours) ... ok
+test_physical_controls_direct_selection_numeric_and_compact_buttons (test_panels_034.Canvas034Tests.test_physical_controls_direct_selection_numeric_and_compact_buttons) ... ok
+test_selected_radio_connect_and_disconnect_are_idempotent (test_panels_034.Canvas034Tests.test_selected_radio_connect_and_disconnect_are_idempotent) ... ok
+test_attenuator_and_preamp_are_real_choices_not_arbitrary_db (test_panels_034.RadioFacts034Tests.test_attenuator_and_preamp_are_real_choices_not_arbitrary_db) ... ok
+test_calibrated_meter_units_missing_values_and_band_power (test_panels_034.RadioFacts034Tests.test_calibrated_meter_units_missing_values_and_band_power) ... ok
+test_civ_pitch_and_noise_levels_roundtrip_use_actual_units (test_panels_034.RadioFacts034Tests.test_civ_pitch_and_noise_levels_roundtrip_use_actual_units) ... ok
+test_every_meter_is_polled_each_cycle (test_panels_034.RadioFacts034Tests.test_every_meter_is_polled_each_cycle) ... ok
+test_model_bands_and_optional_hardware (test_panels_034.RadioFacts034Tests.test_model_bands_and_optional_hardware) ... ok
+test_swr_and_alc_threshold_boundaries (test_panels_034.RadioFacts034Tests.test_swr_and_alc_threshold_boundaries) ... ok
+test_all_parts_controls_and_no_hardware_side_effects (test_preview.PreviewTests.test_all_parts_controls_and_no_hardware_side_effects) ... ok
+test_close_cancels_model_query_before_window_exits (test_preview.PreviewTests.test_close_cancels_model_query_before_window_exits) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_float_fold_hide_restore_each_supported_part (test_preview.PreviewTests.test_float_fold_hide_restore_each_supported_part) ... This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+This plugin does not support raise()
+ok
+test_session_guard_and_mode_switch_not_replaying_preview (test_preview.PreviewTests.test_session_guard_and_mode_switch_not_replaying_preview) ... ok
+test_settings_model_inventory_cancel_and_save (test_preview.PreviewTests.test_settings_model_inventory_cancel_and_save) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_slider_mouse_wheel_keyboard_and_value_label (test_preview.PreviewTests.test_slider_mouse_wheel_keyboard_and_value_label) ... ok
+test_values_survive_poll_and_three_profile_roundtrip (test_preview.PreviewTests.test_values_survive_poll_and_three_profile_roundtrip) ... ok
+test_bcd_and_parser_fragment_echo_and_wrong_radio (test_radio.RadioTests.test_bcd_and_parser_fragment_echo_and_wrong_radio) ... ok
+test_external_tx_not_claimed (test_radio.RadioTests.test_external_tx_not_claimed) ... ok
+test_hamlib_frames_and_readback (test_radio.RadioTests.test_hamlib_frames_and_readback) ... ok
+test_hamlib_mode_names_and_civ_overflow (test_radio.RadioTests.test_hamlib_mode_names_and_civ_overflow) ... ok
+test_optional_nak_and_timeout (test_radio.RadioTests.test_optional_nak_and_timeout) ... ok
+test_ptt_permission_ownership_and_disconnect (test_radio.RadioTests.test_ptt_permission_ownership_and_disconnect) ... ok
+test_three_independent_sessions_and_readback (test_radio.RadioTests.test_three_independent_sessions_and_readback) ... ok
+test_interruption_recovered_on_next_launch (test_recovery.RecoveryTests.test_interruption_recovered_on_next_launch) ... ok
+test_clockwise_drag_and_all_steps_do_not_jump_on_press (test_revision_035.Layout035Tests.test_clockwise_drag_and_all_steps_do_not_jump_on_press) ... ok
+test_move_across_seam_save_restore_and_float_return (test_revision_035.Layout035Tests.test_move_across_seam_save_restore_and_float_return) ... This plugin does not support propagateSizeHints()
+ok
+test_scroll_indicators_only_for_real_hidden_parts_all_directions (test_revision_035.Layout035Tests.test_scroll_indicators_only_for_real_hidden_parts_all_directions) ... ok
+test_single_reference_and_fixed_left_no_scroll (test_revision_035.Layout035Tests.test_single_reference_and_fixed_left_no_scroll) ... ok
+test_toolbar_buttons_only_and_independent_layouts (test_revision_035.Layout035Tests.test_toolbar_buttons_only_and_independent_layouts) ... ok
+test_triple_reference_and_reset_positions (test_revision_035.Layout035Tests.test_triple_reference_and_reset_positions) ... ok
+test_bandwidth_protocol_boundaries_and_signed_bcd (test_revision_035.Radio035Tests.test_bandwidth_protocol_boundaries_and_signed_bcd) ... ok
+test_controls_write_readback_actual_external_changes_and_data_mode (test_revision_035.Radio035Tests.test_controls_write_readback_actual_external_changes_and_data_mode) ... ok
+test_delayed_frequency_reply_still_triggers_initial_acquisition (test_revision_035.Radio035Tests.test_delayed_frequency_reply_still_triggers_initial_acquisition) ... ok
+test_initial_full_read_no_writes_or_tx (test_revision_035.Radio035Tests.test_initial_full_read_no_writes_or_tx) ... ok
+test_nak_is_failure_not_physical_non_support_and_recovers (test_revision_035.Radio035Tests.test_nak_is_failure_not_physical_non_support_and_recovers) ... ok
+test_tune_requires_permission_and_disconnect_stops_owned_tx (test_revision_035.Radio035Tests.test_tune_requires_permission_and_disconnect_stops_owned_tx) ... ok
+test_vfo_commands_and_true_readback_no_fabricated_ab (test_revision_035.Radio035Tests.test_vfo_commands_and_true_readback_no_fabricated_ab) ... ok
+test_auto_civ_without_ports_fails_without_open_or_transmit (test_settings_032.Bundle032Tests.test_auto_civ_without_ports_fails_without_open_or_transmit) ... ok
+test_bundle_hashes_and_pinned_header_model_and_function_ids (test_settings_032.Bundle032Tests.test_bundle_hashes_and_pinned_header_model_and_function_ids) ... ok
+test_release_packaging_preserves_user_data_and_excludes_it_from_zip (test_settings_032.Bundle032Tests.test_release_packaging_preserves_user_data_and_excludes_it_from_zip) ... ok
+test_unconfigured_031_hamlib_migrates_but_explicit_tcp_is_preserved (test_settings_032.Bundle032Tests.test_unconfigured_031_hamlib_migrates_but_explicit_tcp_is_preserved) ... ok
+test_worker_frozen_path_resolves_same_replaceable_dll (test_settings_032.Bundle032Tests.test_worker_frozen_path_resolves_same_replaceable_dll) ... ok
+test_cancel_discards_every_setting_without_save_or_connection (test_settings_032.Settings032Tests.test_cancel_discards_every_setting_without_save_or_connection) ... This plugin does not support propagateSizeHints()
+ok
+test_dll_startup_error_reaps_worker_and_keeps_ui_responsive (test_settings_032.Settings032Tests.test_dll_startup_error_reaps_worker_and_keeps_ui_responsive) ... ok
+test_missing_serial_and_four_audio_endpoints_keep_stable_ids (test_settings_032.Settings032Tests.test_missing_serial_and_four_audio_endpoints_keep_stable_ids) ... This plugin does not support propagateSizeHints()
+ok
+test_part_names_use_theme_accent_without_horizontal_heading_rules (test_settings_032.Settings032Tests.test_part_names_use_theme_accent_without_horizontal_heading_rules) ... ok
+test_psrtty_profile_and_six_inner_tabs_with_grouped_help (test_settings_032.Settings032Tests.test_psrtty_profile_and_six_inner_tabs_with_grouped_help) ... This plugin does not support propagateSizeHints()
+ok
+test_receive_only_test_then_save_and_connect_and_invalidation (test_settings_032.Settings032Tests.test_receive_only_test_then_save_and_connect_and_invalidation) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_same_serial_rejected_across_dll_and_civ_and_hamlib_auto_rejected (test_settings_032.Settings032Tests.test_same_serial_rejected_across_dll_and_civ_and_hamlib_auto_rejected) ... This plugin does not support propagateSizeHints()
+ok
+test_inactive_profiles_remain_disabled_but_overview_is_available (test_ui.UnifiedTabTests.test_inactive_profiles_remain_disabled_but_overview_is_available) ... ok
+test_selection_restores_in_preview_and_after_language_change (test_ui.UnifiedTabTests.test_selection_restores_in_preview_and_after_language_change) ... ok
+test_toolbar_navigation_replaces_tab_bar (test_ui.UnifiedTabTests.test_toolbar_navigation_replaces_tab_bar) ... ok
+test_float_hide_restore_and_roundtrip (test_ui.WorkspaceTests.test_float_hide_restore_and_roundtrip) ... This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+ok
+test_language_switch_keeps_frequency (test_ui.WorkspaceTests.test_language_switch_keeps_frequency) ... ok
+test_no_transmit_controls_enabled (test_ui.WorkspaceTests.test_no_transmit_controls_enabled) ... ok
+test_settings_single_instance_cancel_and_commit (test_ui.WorkspaceTests.test_settings_single_instance_cancel_and_commit) ... This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+This plugin does not support propagateSizeHints()
+ok
+test_single_triple_state_independence_and_swap (test_ui.WorkspaceTests.test_single_triple_state_independence_and_swap) ... This plugin does not support propagateSizeHints()
+ok
+test_cancel_running_worker_is_cooperative_and_does_not_apply (test_update_ui_033.DialogUpdate033Tests.test_cancel_running_worker_is_cooperative_and_does_not_apply) ... ok
+test_modal_select_ok_validates_and_automatically_launches_once (test_update_ui_033.DialogUpdate033Tests.test_modal_select_ok_validates_and_automatically_launches_once) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_parent_refuses_shutdown_without_starting_helper (test_update_ui_033.DialogUpdate033Tests.test_parent_refuses_shutdown_without_starting_helper) ... ok
+test_select_and_cancel_does_not_validate_save_or_launch (test_update_ui_033.DialogUpdate033Tests.test_select_and_cancel_does_not_validate_save_or_launch) ... ok
+test_source_mode_validates_without_helper_or_parent_shutdown (test_update_ui_033.DialogUpdate033Tests.test_source_mode_validates_without_helper_or_parent_shutdown) ... ok
+test_wrong_zip_reports_japanese_error_and_buttons_recover (test_update_ui_033.DialogUpdate033Tests.test_wrong_zip_reports_japanese_error_and_buttons_recover) ... ok
+test_dialog_to_parent_exit_to_real_file_update_and_restart_request (test_update_ui_033.UpdateShutdown033Tests.test_dialog_to_parent_exit_to_real_file_update_and_restart_request) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_handoff_waits_for_owned_ptt_off_and_disconnect (test_update_ui_033.UpdateShutdown033Tests.test_handoff_waits_for_owned_ptt_off_and_disconnect) ... ok
+test_helper_launch_failure_leaves_parent_usable (test_update_ui_033.UpdateShutdown033Tests.test_helper_launch_failure_leaves_parent_usable) ... ok
+test_uncertain_ptt_or_save_failure_prevents_handoff (test_update_ui_033.UpdateShutdown033Tests.test_uncertain_ptt_or_save_failure_prevents_handoff) ... ok
+test_bad_payload_never_becomes_ready_or_leaves_stage (test_update_ui_033.UpdateTransaction033Tests.test_bad_payload_never_becomes_ready_or_leaves_stage) ... ok
+test_cancellable_byte_progress_and_partial_stage_cleanup (test_update_ui_033.UpdateTransaction033Tests.test_cancellable_byte_progress_and_partial_stage_cleanup) ... ok
+test_helper_applies_and_restarts_preserving_config (test_update_ui_033.UpdateTransaction033Tests.test_helper_applies_and_restarts_preserving_config) ... ok
+test_helper_wait_failure_never_applies_or_restarts (test_update_ui_033.UpdateTransaction033Tests.test_helper_wait_failure_never_applies_or_restarts) ... ok
+test_same_version_repair_and_identical_rejection (test_update_ui_033.UpdateTransaction033Tests.test_same_version_repair_and_identical_rejection) ... ok
+test_paths (test_updater.Updates.test_paths) ... ok
+test_update_and_rollback (test_updater.Updates.test_update_and_rollback) ... ok
+
+----------------------------------------------------------------------
+Ran 102 tests in 75.131s
+
+OK
+/tmp/tmpp0zsnuuf/release/PSDock_0.35_WINDOWS.zip
