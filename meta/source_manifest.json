@@ -4,6 +4,18 @@
   "revision": "FIX1-review",
   "files": [
     {
+      "path": ".gitattributes",
+      "sha256": "29891543d856434b6f796e7e4733f285f2b358aa81c2948fcb64e8f4b598ba2c"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "d6aa6b0fe09c6b5e0f5dad4c958e5ef9ed4af86438524e81eaafbb4f8360af6b"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
       "path": "PATCH_0.35.md",
       "sha256": "ed3c44d66f5245173535e84e6049d9d5b07ad0dd96d14070564561cf05a6bbb2"
     },
@@ -36,8 +48,12 @@
       "sha256": "4de5982cbcfcc63a3e8bad3787b60deff98d5e100095e73ee3b11562da9b801f"
     },
     {
+      "path": "README.md",
+      "sha256": "492445d53508dfe9d8e3b43e91b1e833e72d6266a5d2ad894bdaa22fa91418d7"
+    },
+    {
       "path": "START_HERE.md",
-      "sha256": "64a733295b347ba87f2cd472c621d343e6c0f9e58ba3e5bc2c1e3023cde207e9"
+      "sha256": "0655b7b46d3f84c4269315f902c50219ed60f65fb6793ddc0583493bd0a54738"
     },
     {
       "path": "assets/fonts/NOTICE.txt",
@@ -101,7 +117,7 @@
     },
     {
       "path": "docs/DISTRIBUTION_TERMS.txt",
-      "sha256": "401774fcb76b240068b83151fd5c28c4d1fbdb02af57298abe020d87bdae35f1"
+      "sha256": "e27aa0813397cc2e92d9eb2cef8c0b45cce91512ba301a25dc937997791595b2"
     },
     {
       "path": "docs/DSTAR_REFERENCES.md",
@@ -133,7 +149,7 @@
     },
     {
       "path": "docs/THIRD_PARTY.md",
-      "sha256": "78f08e887bace5ebf2d163caf0f04154316c5d952ffc875ae77d95cb1dd59b66"
+      "sha256": "72feced738466c0d84e43a61a8cdd2dec4ae35bbc246c31ff40ce85ad05df0f2"
     },
     {
       "path": "docs/UNIMPLEMENTED.md",
@@ -449,7 +465,7 @@
     },
     {
       "path": "psdock/update_ui.py",
-      "sha256": "7f776cb3be989f7cf4a75e859c64fb3d2bac753e9f59e1051089182d3cbeb1ea"
+      "sha256": "655fd36dbce8c2a6ae816850e845905856427534e78740a6791660193dcc8c28"
     },
     {
       "path": "psdock/updater.py",
@@ -601,7 +617,7 @@
     },
     {
       "path": "tests/test_revision_036.py",
-      "sha256": "2e54cf9b6fc72824871ec4b45860be2d89060e896c3a1208a295c658d37d8e42"
+      "sha256": "ea1e14376903938c1a5308a6d42119121a74e3b21d43b3688498c4c3be2e7f09"
     },
     {
       "path": "tests/test_revision_038.py",
@@ -617,7 +633,7 @@
     },
     {
       "path": "tests/test_settings_032.py",
-      "sha256": "e6342253d244e075b97018c24fb78e762be550f159247afa8ccd9af0bcb7ab62"
+      "sha256": "c9c602ed0d452ee1e961563e0ab6bdabe26238a1ecdc7b4bf38a19a148269df6"
     },
     {
       "path": "tests/test_ui.py",
@@ -725,7 +741,7 @@
     },
     {
       "path": "tools/build.py",
-      "sha256": "e5aac8fc57380aa781bf1f996b9a26841a608dac27a34a972cd941f341409185"
+      "sha256": "01ebe05fb698b028dba9a1110f7404fc9a4b15ae57390d8ac5fb9bb7eb9b2f37"
     },
     {
       "path": "tools/check_hamlib_dummy.py",

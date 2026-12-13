@@ -1,19 +1,18 @@
-PSDock 0.37
-
+PSDock (Parallel Station Dock)
 Copyright (c) 2026 H.Tanaka (JH1HST)
-Originally developed by H.Tanaka (JH1HST)
 AKIHABARA-GIKEN/PS Ham-ware
+SPDX-License-Identifier: GPL-3.0-only
 
-再配布について
+PSDock本体はGNU General Public License v3.0（GPL第3版）に基づき、利用、改変、再配布できます。
+適用法令で認められる範囲で、本ソフトウェアは無保証で提供されます。
+ライセンス全文はソースのルートにある LICENSE、またはWindows配布版の docs/LICENSE.txt を参照してください。
+同梱の第三者ソフトウェアとフォントには、それぞれのライセンスが適用されます。詳細は docs/THIRD_PARTY.md を参照してください。
 
-無改変版の再配布は認めていません。作者の配布元を案内してください。
+PSDock is free software. You may redistribute and modify it under version 3
+of the GNU General Public License as published by the Free Software Foundation.
+PSDock comes without warranty to the extent permitted by applicable law.
+See LICENSE in the source tree or docs/LICENSE.txt in the Windows package.
+Third-party software and fonts retain their own licenses. See docs/THIRD_PARTY.md.
 
-改良版を再配布する場合は、元となるPSDockの版、変更箇所・変更内容、改良版の名称と版、配布責任者を明示してください。
-
-また、対応する改良版のソースコード全体と、ビルドに必要なスクリプト・設定を受領者が取得できるようにしてください。
-
-改良版の配布前に、作者へ改良内容、配布先、配布者本人の氏名と連絡先を通知してください。作者の個別承認を条件とするものではありません。
-
-元作者の表示を保持し、作者の公式版または作者が保証する版であると誤認させないでください。
-
-Python、PySide6/Qt、PyInstallerその他の第三者ソフトウェアには、それぞれの利用条件が適用されます。
+https://github.com/na2jpn/PSDock
+https://www.gnu.org/licenses/gpl-3.0.html

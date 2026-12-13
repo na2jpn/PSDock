@@ -127,6 +127,7 @@ class Bundle032Tests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)
             for name in ('lang','docs','assets'):(root/name).mkdir()
+            shutil.copy2(ROOT/'LICENSE',root/'LICENSE')
             shutil.copytree(ROOT/'assets/fonts',root/'assets/fonts')
             shutil.copytree(ROOT/'runtime/hamlib',root/'runtime/hamlib',copy_function=shutil.copy2)
             shutil.copytree(ROOT/'runtime/ftdi',root/'runtime/ftdi',copy_function=shutil.copy2)
@@ -143,6 +144,7 @@ class Bundle032Tests(unittest.TestCase):
             archive=root/f'release/PSDock_{VERSION}_WINDOWS.zip';self.assertTrue(archive.is_file())
             with zipfile.ZipFile(archive) as z:
                 self.assertFalse(any('/config/' in name for name in z.namelist()))
+                self.assertEqual(z.read('PSDock/docs/LICENSE.txt'),(ROOT/'LICENSE').read_bytes())
                 self.assertIn('PSDock/runtime/hamlib-worker.exe',z.namelist());self.assertIsNone(z.testzip())
                 for name in ('NotoSansJP-Regular.otf','NotoSansJP-Bold.otf','OFL.txt','NOTICE.txt','manifest.json'):
                     self.assertEqual(z.read('PSDock/assets/fonts/'+name),(ROOT/'assets/fonts'/name).read_bytes())

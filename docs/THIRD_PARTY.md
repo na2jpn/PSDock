@@ -2,7 +2,7 @@
 
 この全ソースZIPにはPython、Qt、PySide6、PyInstallerのバイナリーを同梱していません。
 Windowsビルド時はrequirements-build.txtに指定した外部パッケージを取得します。
-PSDock自身の利用条件はDISTRIBUTION_TERMS.txt。第三者の権利・利用条件を変更しません。
+PSDock本体にはGNU General Public License v3.0（GPL-3.0-only）が適用されます。詳細は同じフォルダーのDISTRIBUTION_TERMS.txtを参照してください。第三者の権利・利用条件は変更しません。
 
 - Python: Python Software Foundation License。https://docs.python.org/3/license.html
 - PySide6 / shiboken6 / Qt: Qt for Python / The Qt Company and contributors。

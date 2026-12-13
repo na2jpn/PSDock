@@ -46,4 +46,6 @@ FIX1では、PTT・TUNEの操作許可表示と停止処理、スコープの操
 
 H.Tanaka（JH1HST）／ AKIHABARA-GIKEN / PS Ham-ware
 
-[再配布条件](docs/DISTRIBUTION_TERMS.txt) ・ [第三者ソフトウェアの利用条件](docs/THIRD_PARTY.md) ・ [同梱のHamlibについて](docs/HAMLIB.md)
+PSDock本体は [GNU General Public License v3.0](LICENSE)（`GPL-3.0-only`）で公開しています。同梱の第三者ソフトウェアとフォントには、それぞれのライセンスが適用されます。
+
+[利用・再配布について](docs/DISTRIBUTION_TERMS.txt) ・ [第三者ソフトウェアの利用条件](docs/THIRD_PARTY.md) ・ [同梱のHamlibについて](docs/HAMLIB.md)

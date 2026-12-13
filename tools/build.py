@@ -50,6 +50,7 @@ def main():
     shutil.copytree(ROOT/'runtime/hamlib',app/'runtime/hamlib',dirs_exist_ok=True)
     shutil.copytree(ROOT/'runtime/ftdi',app/'runtime/ftdi',dirs_exist_ok=True)
     for name in ['lang','docs','assets']:shutil.copytree(ROOT/name,app/name,dirs_exist_ok=True)
+    shutil.copy2(ROOT/'LICENSE',app/'docs/LICENSE.txt')
     collect_licenses(app);(app/'meta').mkdir(exist_ok=True)
     manifest={'product':'PSDock','version':VERSION,'kind':'windows-full','schema':1,'files':[]}
     for path in sorted(app.rglob('*')):

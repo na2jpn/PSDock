@@ -99,6 +99,6 @@ D-StarBeacon／D-StarReceiveはRS-MS1A連携による画像復元・表示の参
 - `docs/UPDATE.md`：更新と復元
 - `docs/DSTAR_REFERENCES.md`：D-STAR参考実装
 - `docs/preview_035_*.png`：実際に起動した画面の確認画像
-- `docs/DISTRIBUTION_TERMS.txt`、`docs/THIRD_PARTY.md`：利用条件
+- [GNU General Public License v3.0](LICENSE)（`GPL-3.0-only`）・[PSDockの利用条件](docs/DISTRIBUTION_TERMS.txt)・[第三者ソフトウェアの利用条件](docs/THIRD_PARTY.md)
 
 この環境ではWindows EXEのビルドと物理無線機での確認は行っていません。
